@@ -11973,14 +11973,19 @@ export default function App() {
           <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-10">
             {renderPage()}
 
-            <footer className="mt-16 pt-6 border-t border-slate-200 dark:border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                <span>VirtualLab — Безопасная виртуальная научная лаборатория для школьников</span>
+            <footer className="mt-16 pt-6 border-t border-slate-200 dark:border-slate-800/80 text-xs text-slate-500 dark:text-slate-400">
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                  <span>VirtualLab — Безопасная виртуальная научная лаборатория для школьников</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <GraduationCap className="w-4 h-4" />
+                  <span>Физика • Химия • Биология</span>
+                </div>
               </div>
-              <div className="flex items-center gap-1.5">
-                <GraduationCap className="w-4 h-4" />
-                <span>Физика • Химия • Биология</span>
+              <div className="mt-3 text-center text-[11px] text-slate-400 dark:text-slate-500">
+                Проект сделан Аружан Рабхаткызы
               </div>
             </footer>
           </main>
